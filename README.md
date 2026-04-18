@@ -7,6 +7,8 @@ A modern, feature-rich todo list application built with React, TypeScript, and T
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38bdf8)
 ![Vite](https://img.shields.io/badge/Vite-8.0-646cff)
 
+## 🚀 [Live Demo](https://advanced-todo-topaz.vercel.app)
+
 ## Features
 
 - **Task Management**: Add, edit, delete, and complete tasks
